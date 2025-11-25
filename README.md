@@ -11,11 +11,7 @@ A cada tentativa, o programa informa se o palpite está acima ou abaixo do núme
 Conceitos praticados:
 
 Random
-
-Estruturas de repetição (for)
-
-Condicionais (if / else)
-
+Condicionais (if / else e switch case)
 Entrada de dados com Scanner
 
 ✋ Pedra, Papel ou Tesoura
@@ -25,11 +21,7 @@ O jogador escolhe sua jogada e o computador gera a dele aleatoriamente.
 O programa compara as opções e informa quem venceu.
 
 Conceitos praticados:
-
 Estruturas condicionais
-
 Random
-
 Comparação de strings / inteiros
-
 Validação simples de entrada
