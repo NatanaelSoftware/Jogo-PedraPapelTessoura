@@ -12,7 +12,7 @@ Conceitos praticados:
 
 Random
 
-Estruturas de repetição (while)
+Estruturas de repetição (for)
 
 Condicionais (if / else)
 
